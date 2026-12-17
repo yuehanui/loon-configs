@@ -1,0 +1,4 @@
+# To ensure SiriAI functions normally, this ruleset shall be placed after the SiriAI ruleset.
+DOMAIN-SUFFIX, icloud-content.com
+DOMAIN-SUFFIX, icloud.com
+DOMAIN-SUFFIX, apple.com
